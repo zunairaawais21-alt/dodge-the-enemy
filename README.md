@@ -17,7 +17,7 @@ A 2D Windows Forms arcade game built using C# and Object-Oriented Programming (O
 * **IDE:** Visual Studio Community
 
 ## 📊 Project Documentation
-* The structural blueprint of the system can be found in the attached **[UML_Class_Diagram.pdf](./UML_Class_Diagram.pdf)** file, detailing the OOP relationships, inheritance structures, and game loops.
+* The structural blueprint of the system can be found in the attached **[CLASS DIAGRAM DTE.PDF](./UML_Class_Diagram.pdf)** file, detailing the OOP relationships, inheritance structures, and game loops.
 
 ## 🚀 How to Run the Game
 1. Clone this repository to your local machine.
